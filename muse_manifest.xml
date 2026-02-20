@@ -1,0 +1,334 @@
+<manifest alg="2" build="2015.0.0.309" opt="true" iceEnabled="true" iceMarkupVersion="2" exportTarget="other" domain="guajesyotroslenguajes.org" resolutions="1x" timestamp="1771621290894">
+  <folder name="css">
+    <file name="site_global.css" crc="4052507572"/>
+    <file name="master_a-p_g_-maestra.css" crc="517928094" ref="index:capacitación:nuestros-programas:contacto:lenguaje:misión:audición:nuestros-valores:lengua-de-señas-mexicana:visión:café-para-padres:aprendizaje:formulario:anuncios-importantes:altas:noticias"/>
+    <file name="index.css" crc="406629700" ref="index"/>
+    <file name="capacitaci_n.css" crc="4018649802" ref="capacitación"/>
+    <file name="nuestros-programas.css" crc="257541267" ref="nuestros-programas"/>
+    <file name="contacto.css" crc="350502261" ref="contacto"/>
+    <file name="lenguaje.css" crc="219010195" ref="lenguaje"/>
+    <file name="misi_n.css" crc="3760406858" ref="misión"/>
+    <file name="audici_n.css" crc="4015654883" ref="audición"/>
+    <file name="nuestros-valores.css" crc="124783116" ref="nuestros-valores"/>
+    <file name="lengua-de-se_as-mexicana.css" crc="126086884" ref="lengua-de-señas-mexicana"/>
+    <file name="visi_n.css" crc="3250109" ref="visión"/>
+    <file name="caf_-para-padres.css" crc="4241833301" ref="café-para-padres"/>
+    <file name="aprendizaje.css" crc="4155443581" ref="aprendizaje"/>
+    <file name="formulario.css" crc="4246905111" ref="formulario"/>
+    <file name="anuncios-importantes.css" crc="7223098" ref="anuncios-importantes"/>
+    <file name="altas.css" crc="3978721596" ref="altas"/>
+    <file name="noticias.css" crc="526278361" ref="noticias"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="4255413929" ref="phone>index:phone>misión:phone>visión:phone>nuestros-valores:phone>nuestros-programas:phone>lenguaje:phone>formulario:phone>audición:phone>aprendizaje:phone>lengua-de-señas-mexicana:phone>capacitación:phone>café-para-padres:phone>noticias:phone>anuncios-importantes:phone>altas:phone>contacto:index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="museutils.js" crc="183364071" ref="phone>index:phone>misión:phone>visión:phone>nuestros-valores:phone>nuestros-programas:phone>lenguaje:phone>formulario:phone>audición:phone>aprendizaje:phone>lengua-de-señas-mexicana:phone>capacitación:phone>café-para-padres:phone>noticias:phone>anuncios-importantes:phone>altas:phone>contacto:index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="jquery.watch.js" crc="71412426" ref="phone>index:phone>misión:phone>visión:phone>nuestros-valores:phone>nuestros-programas:phone>lenguaje:phone>formulario:phone>audición:phone>aprendizaje:phone>lengua-de-señas-mexicana:phone>capacitación:phone>café-para-padres:phone>noticias:phone>anuncios-importantes:phone>altas:phone>contacto:index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="pie.js" crc="3827607177" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="jquery.musemenu.js" crc="3957776250" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="webpro.js" crc="3803554875" ref="index:lenguaje:lengua-de-señas-mexicana:audición:formulario:capacitación:contacto:aprendizaje:café-para-padres"/>
+    <file name="musewpslideshow.js" crc="242596657" ref="index:lenguaje:lengua-de-señas-mexicana:audición:capacitación:aprendizaje:café-para-padres"/>
+    <file name="jquery.museoverlay.js" crc="493285861" ref="index:lenguaje:lengua-de-señas-mexicana:audición:capacitación:aprendizaje:café-para-padres"/>
+    <file name="touchswipe.js" crc="4038331989" ref="index:lenguaje:lengua-de-señas-mexicana:audición:capacitación:aprendizaje:café-para-padres"/>
+    <file name="html5shiv.js" crc="4241844378" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="4004268962" ref="noticias:altas:visión"/>
+    <file name="form_check.php" crc="277267350" ref="formulario:contacto"/>
+    <file name="form_throttle.php" crc="3908387251" ref="formulario:contacto"/>
+    <file name="form_process.php" crc="24249335" ref="formulario:contacto"/>
+    <file name="form-u4146.php" crc="479566927" ref="formulario"/>
+    <file name="form-u1184.php" crc="157012811" ref="contacto"/>
+  </folder>
+  <folder name="images">
+    <file name="svg pegado 271674x260.svg" crc="48874562" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="svg pegado 271674x260_poster_.png" crc="3856741417" ref="index"/>
+    <file name="u806-4.png" crc="394852853" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5668-4.png" crc="3835734849" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5678-4.png" crc="213720041" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5683-4.png" crc="4052961691" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5649-4.png" crc="515964258" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5689-4.png" crc="4065056531" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5731-4.png" crc="36643251" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5697-4.png" crc="345445288" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5703-4.png" crc="236983969" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5710-4.png" crc="4182835975" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5718-4.png" crc="308595171" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5727-4.png" crc="395992980" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5654-4.png" crc="475409432" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5738-4.png" crc="3955257744" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5745-4.png" crc="534120575" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u5662-4.png" crc="4235407293" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u1096-4.png" crc="4021967132" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="whatsapp image 2026-01-23 at 23331 pm.jpg" crc="3889131301" seo="true" ref="index"/>
+    <file name="blank.gif" crc="4208392903" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="whatsapp image 2026-01-23 at 11826 pm.jpg" crc="3949851985" seo="true" ref="index"/>
+    <file name="chicas.jpg" crc="530147270" seo="true" ref="index"/>
+    <file name="whatsapp image 2026-01-23 at 11934 pm.jpg" crc="522200223" seo="true" ref="index"/>
+    <file name="loading.gif" crc="3815509949" ref="index:lenguaje:lengua-de-señas-mexicana:audición:capacitación:aprendizaje:café-para-padres"/>
+    <file name="u1594-4.png" crc="3918538827" ref="index"/>
+    <file name="u1578-6.png" crc="366067106" ref="index"/>
+    <file name="svg pegado 361394x361.svg" crc="306810257" ref="index"/>
+    <file name="svg pegado 361394x361_poster_.png" crc="267601500" ref="index"/>
+    <file name="svg pegado 335362x278.svg" crc="3882524056" ref="index"/>
+    <file name="svg pegado 335362x278_poster_.png" crc="276797672" ref="index"/>
+    <file name="svg pegado 270898x315.svg" crc="32117491" ref="index"/>
+    <file name="svg pegado 270898x315_poster_.png" crc="3795716080" ref="index"/>
+    <file name="u1628_states.png" crc="526139297" ref="index"/>
+    <file name="u1628_states-r.png" crc="4003182646" ref="index"/>
+    <file name="u1629_states.png" crc="381694311" ref="index"/>
+    <file name="u1629_states-r.png" crc="149997181" ref="index"/>
+    <file name="u1630_states.png" crc="233060000" ref="index"/>
+    <file name="u1630_states-r.png" crc="303920139" ref="index"/>
+    <file name="u1659-4.png" crc="3792670829" ref="index"/>
+    <file name="whatsapp image 2026-02-02 at 10923 pm.jpg" crc="36226294" ref="index"/>
+    <file name="u3603-4.png" crc="72926779" ref="index"/>
+    <file name="u3381-4.png" crc="3829896505" ref="index"/>
+    <file name="u3388-13.png" crc="301937622" ref="index"/>
+    <file name="whatsapp image 2026-02-02 at 10923 pm (1).jpg" crc="4290713560" ref="index"/>
+    <file name="u3604-4.png" crc="72926779" ref="index"/>
+    <file name="u3382-4.png" crc="3914809380" ref="index"/>
+    <file name="u3390-16.png" crc="3854833210" ref="index"/>
+    <file name="whatsapp image 2026-02-04 at 123840 pm.jpg" crc="4105509162" ref="index"/>
+    <file name="u3611-4.png" crc="472677871" ref="index"/>
+    <file name="u3383-4.png" crc="3882925646" ref="index"/>
+    <file name="u3392-7.png" crc="289292549" ref="index"/>
+    <file name="whatsapp image 2026-02-06 at 14416 pm.jpg" crc="3809527309" ref="index"/>
+    <file name="u4083-4.png" crc="4258165304" ref="index"/>
+    <file name="u4076-4.png" crc="3969287549" ref="index"/>
+    <file name="u4079-10.png" crc="8391840" ref="index"/>
+    <file name="whatsapp image 2026-02-04 at 122219 pm.jpg" crc="323553917" ref="index"/>
+    <file name="u4084-4.png" crc="72926779" ref="index"/>
+    <file name="u4077-4.png" crc="4250239562" ref="index"/>
+    <file name="u4080-24.png" crc="272517985" ref="index"/>
+    <file name="whatsapp image 2026-02-06 at 14416 pm (1).jpg" crc="3941087699" ref="index"/>
+    <file name="u4085-4.png" crc="4184321742" ref="index"/>
+    <file name="u4078-4.png" crc="535972888" ref="index"/>
+    <file name="u5927-21.png" crc="4160743541" ref="index"/>
+    <file name="u562-4.png" crc="3819956828" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="svg pegado 422929x422.svg" crc="4261347669" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="svg pegado 422929x422_poster_.png" crc="4251967008" ref="index"/>
+    <file name="svg pegado 398322x398.svg" crc="456926228" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="svg pegado 398322x398_poster_.png" crc="3909487324" ref="index"/>
+    <file name="svg pegado 355585x573.svg" crc="3795069280" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="svg pegado 355585x573_poster_.png" crc="279660655" ref="index"/>
+    <file name="u2076.png" crc="504852137" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u2076-r.png" crc="3806642210" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u2087.png" crc="3977835312" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="u2087-r.png" crc="4293217743" ref="index:noticias:nuestros-programas:lenguaje:lengua-de-señas-mexicana:audición:formulario:anuncios-importantes:altas:capacitación:contacto:misión:nuestros-valores:visión:aprendizaje:café-para-padres"/>
+    <file name="tablero-corcho-pequeño.png" crc="3776342545" seo="true" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 75150 pm.jpg" crc="480077059" ref="noticias"/>
+    <file name="u4375-4.png" crc="3928360583" ref="noticias"/>
+    <file name="svg pegado 112807x22.svg" crc="181123992" ref="noticias"/>
+    <file name="svg pegado 112807x22_poster_.png" crc="3938330445" ref="noticias"/>
+    <file name="tablero-corcho-vectorial-3d-realista-marco-madera.png" crc="430507346" seo="true" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 74138 pm (1).jpg" crc="4173050" seo="true" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 74137 pm.jpg" crc="134358564" seo="true" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 74138 pm.jpg" crc="4037331735" seo="true" ref="noticias"/>
+    <file name="u4283-4.png" crc="4171447007" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 74622 pm-crop-u4331.jpg" crc="9215898" ref="noticias"/>
+    <file name="u4346-4.png" crc="53411983" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 74622 pm (1).jpg" crc="4090282777" seo="true" ref="noticias"/>
+    <file name="whatsapp image 2026-02-10 at 14335 pm.jpg" crc="426837818" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 74403 pm (1).jpg" crc="62083953" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 74403 pm.jpg" crc="4159556472" ref="noticias"/>
+    <file name="u5239-4.png" crc="4002032150" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 74300 pm.jpg" crc="3893198743" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 74300 pm (1).jpg" crc="371103780" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 75025 pm.jpg" crc="3886127118" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 75025 pm (1).jpg" crc="154151248" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 75025 pm (2).jpg" crc="296848426" ref="noticias"/>
+    <file name="u5282-4.png" crc="166284528" ref="noticias"/>
+    <file name="u5295-4.png" crc="4149032053" ref="noticias"/>
+    <file name="whatsapp image 2026-01-30 at 74300 pm (2).jpg" crc="88365852" ref="noticias"/>
+    <file name="u5207-4.png" crc="535600707" ref="noticias"/>
+    <file name="u5208-4.png" crc="117981613" ref="noticias"/>
+    <file name="u1073-4.png" crc="3905772809" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-01-31 at 24504 pm-ieu3050-fr.png" crc="3904188684" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-01-31 at 24504 pm.jpg" crc="490035010" ref="nuestros-programas"/>
+    <file name="u1074-4.png" crc="3915653262" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-01-31 at 31846 pm-ieu3238-fr.png" crc="165484038" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-01-31 at 31846 pm.jpg" crc="3885832307" ref="nuestros-programas"/>
+    <file name="u2792-4.png" crc="3760384307" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-01-31 at 32236 pm-ieu3245-fr.png" crc="3934777704" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-01-31 at 32236 pm.jpg" crc="4135489312" ref="nuestros-programas"/>
+    <file name="u2791-4.png" crc="506207646" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-01-30 at 73427 pm-ieu3253-fr.png" crc="422034481" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-01-30 at 73427 pm.jpg" crc="459920945" ref="nuestros-programas"/>
+    <file name="u2050-4.png" crc="298156880" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-02-04 at 13158 pm-ieu4051-fr.png" crc="413039583" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-02-04 at 13158 pm.jpg" crc="3883262154" ref="nuestros-programas"/>
+    <file name="u3402-4.png" crc="383847835" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-02-04 at 13504 pm-ieu3403-fr.png" crc="325202058" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-02-04 at 13504 pm.jpg" crc="4003307130" ref="nuestros-programas"/>
+    <file name="whatsapp image 2026-01-31 at 25132 pm-crop-u3168.jpg" crc="3965734401" ref="lenguaje"/>
+    <file name="whatsapp image 2026-01-31 at 24835 pm (1)-crop-u3211.jpg" crc="489730970" ref="lenguaje"/>
+    <file name="whatsapp image 2026-01-31 at 25035 pm.jpg" crc="3759644046" seo="true" ref="lenguaje"/>
+    <file name="whatsapp image 2026-01-31 at 24835 pm-crop-u3229.jpg" crc="4135809719" ref="lenguaje"/>
+    <file name="u2382-4.png" crc="243122958" ref="lenguaje"/>
+    <file name="svg pegado 27932x127.svg" crc="3908751760" ref="lenguaje:capacitación:aprendizaje"/>
+    <file name="svg pegado 27932x127_poster_.png" crc="3879567513" ref="lenguaje"/>
+    <file name="u2310-4.png" crc="3942522399" ref="lenguaje"/>
+    <file name="u2323-4.png" crc="3791085376" ref="lenguaje"/>
+    <file name="svg pegado 4106x57.svg" crc="4246969825" ref="lenguaje:lengua-de-señas-mexicana:audición:capacitación:aprendizaje:café-para-padres"/>
+    <file name="svg pegado 4106x57_poster_.png" crc="456796785" ref="lenguaje"/>
+    <file name="svg pegado 4106x572.svg" crc="208175907" ref="lenguaje:lengua-de-señas-mexicana:audición:capacitación:aprendizaje:café-para-padres"/>
+    <file name="svg pegado 4106x57_poster_2.png" crc="16200759" ref="lenguaje"/>
+    <file name="u2325-4.png" crc="3985880807" ref="lenguaje"/>
+    <file name="svg pegado 27932x1272.svg" crc="459360847" ref="lengua-de-señas-mexicana:audición:café-para-padres"/>
+    <file name="svg pegado 27932x127_poster_2.png" crc="4291859299" ref="lengua-de-señas-mexicana"/>
+    <file name="u2468-5.png" crc="3812838460" ref="lengua-de-señas-mexicana"/>
+    <file name="u2472-4.png" crc="4030551449" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 125702 pm (2)-crop-u3627.jpg" crc="27905713" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 125702 pm (1)-crop-u3681.jpg" crc="3976721315" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 125702 pm.jpg" crc="309238328" seo="true" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 10058 pm (3).jpg" crc="450123001" seo="true" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 10058 pm (2)-crop-u3763.jpg" crc="4262595527" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 10058 pm (1)-crop-u3772.jpg" crc="515527043" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 10058 pm-crop-u3781.jpg" crc="390788846" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 10719 pm-crop-u3794.jpg" crc="3841024199" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 11522 pm.jpg" crc="143950622" seo="true" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 10616 pm (2)-crop-u3853.jpg" crc="295755127" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 10616 pm (1)-crop-u3862.jpg" crc="4210322838" ref="lengua-de-señas-mexicana"/>
+    <file name="whatsapp image 2026-02-04 at 10616 pm-crop-u3871.jpg" crc="219750051" ref="lengua-de-señas-mexicana"/>
+    <file name="u3699-4.png" crc="460037251" ref="lengua-de-señas-mexicana"/>
+    <file name="u2471-4.png" crc="3985880807" ref="lengua-de-señas-mexicana"/>
+    <file name="u2408-4.png" crc="15668658" ref="audición"/>
+    <file name="whatsapp image 2026-01-31 at 34847 pm (2).jpg" crc="4147917977" seo="true" ref="audición"/>
+    <file name="whatsapp image 2026-01-31 at 34847 pm (1).jpg" crc="3936268671" seo="true" ref="audición"/>
+    <file name="whatsapp image 2026-01-31 at 34847 pm-crop-u3332.jpg" crc="137659012" ref="audición"/>
+    <file name="whatsapp image 2026-01-31 at 35027 pm.jpg" crc="51763706" seo="true" ref="audición"/>
+    <file name="u2366-5.png" crc="3773888370" ref="audición"/>
+    <file name="u2367-18.png" crc="3824310689" ref="audición"/>
+    <file name="u2369-4.png" crc="3985880807" ref="audición"/>
+    <file name="u4177-17.png" crc="112932930" ref="formulario"/>
+    <file name="u4177-17-r.png" crc="132547135" ref="formulario"/>
+    <file name="u4177-17-m.png" crc="132547135" ref="formulario"/>
+    <file name="u4177-17-fs.png" crc="170992672" ref="formulario"/>
+    <file name="whatsapp image 2026-02-10 at 24751 pm.jpg" crc="4196186985" ref="formulario"/>
+    <file name="svg pegado 25193x293.svg" crc="3891077967" ref="anuncios-importantes"/>
+    <file name="svg pegado 25193x293_poster_.png" crc="4105736420" ref="anuncios-importantes"/>
+    <file name="u5355-4.png" crc="237319334" ref="anuncios-importantes"/>
+    <file name="u5463-5.png" crc="80497886" ref="anuncios-importantes"/>
+    <file name="u5837_states.png" crc="356978111" ref="anuncios-importantes"/>
+    <file name="u5837_states-r.png" crc="175571678" ref="anuncios-importantes"/>
+    <file name="svg pegado 535341x604.svg" crc="319541636" ref="altas"/>
+    <file name="svg pegado 535341x604_poster_.png" crc="4067977008" ref="altas"/>
+    <file name="whatsapp image 2026-02-13 at 23432 pm.jpg" crc="517025852" ref="altas"/>
+    <file name="whatsapp image 2026-02-13 at 30041 pm.jpg" crc="417637755" ref="altas"/>
+    <file name="whatsapp image 2026-02-13 at 33730 pm.jpg" crc="3920157363" ref="altas"/>
+    <file name="whatsapp image 2026-02-13 at 30550 pm.jpg" crc="3976835882" ref="altas"/>
+    <file name="u5551-8.png" crc="4183783530" ref="altas"/>
+    <file name="whatsapp image 2026-02-15 at 24145 pm.jpg" crc="4094248119" ref="altas"/>
+    <file name="whatsapp image 2026-02-15 at 24006 pm.jpg" crc="4007547089" ref="altas"/>
+    <file name="whatsapp image 2026-02-15 at 23902 pm.jpg" crc="4147936200" ref="altas"/>
+    <file name="whatsapp image 2026-02-15 at 25003 pm.jpg" crc="4227031740" ref="altas"/>
+    <file name="whatsapp image 2026-02-15 at 25340 pm.jpg" crc="3915596353" ref="altas"/>
+    <file name="whatsapp image 2026-02-15 at 25956 pm.jpg" crc="458349146" ref="altas"/>
+    <file name="u2852-4.png" crc="3971298205" ref="capacitación"/>
+    <file name="whatsapp image 2026-01-25 at 50049 pm (1)-crop-u3978.jpg" crc="223297502" ref="capacitación"/>
+    <file name="whatsapp image 2026-02-04 at 12513 pm.jpg" crc="192622603" seo="true" ref="capacitación"/>
+    <file name="whatsapp image 2026-02-04 at 12512 pm-crop-u4041.jpg" crc="222577352" ref="capacitación"/>
+    <file name="u2848-5.png" crc="236260501" ref="capacitación"/>
+    <file name="u2851-4.png" crc="3985880807" ref="capacitación"/>
+    <file name="u1191-17.png" crc="4046203647" ref="contacto"/>
+    <file name="u1191-17-r.png" crc="3794625429" ref="contacto"/>
+    <file name="u1191-17-m.png" crc="3794625429" ref="contacto"/>
+    <file name="u1191-17-fs.png" crc="435128433" ref="contacto"/>
+    <file name="svg pegado 1919877x1919.svg" crc="85752765" ref="contacto"/>
+    <file name="svg pegado 1919877x1919_poster_.png" crc="192771783" ref="contacto"/>
+    <file name="svg pegado 16644x166.svg" crc="372373002" ref="contacto"/>
+    <file name="svg pegado 16644x166_poster_.png" crc="4082425225" ref="contacto"/>
+    <file name="u1220_states.png" crc="3999079410" ref="contacto"/>
+    <file name="u1220_states-r.png" crc="509793838" ref="contacto"/>
+    <file name="u1221_states.png" crc="4100827291" ref="contacto"/>
+    <file name="u1221_states-r.png" crc="3849686818" ref="contacto"/>
+    <file name="u4111_states.png" crc="4137766781" ref="contacto"/>
+    <file name="u4111_states-r.png" crc="3799207132" ref="contacto"/>
+    <file name="u5566_states.png" crc="356524308" ref="contacto"/>
+    <file name="u5566_states-r.png" crc="4232471461" ref="contacto"/>
+    <file name="whatsapp image 2026-02-06 at 14416 pm (2).jpg" crc="424388060" ref="contacto"/>
+    <file name="whatsapp image 2026-02-06 at 14416 pm (3).jpg" crc="47943015" ref="contacto"/>
+    <file name="u4140-4.png" crc="316882015" ref="contacto"/>
+    <file name="u4142-4.png" crc="486637200" ref="contacto"/>
+    <file name="u4139-4.png" crc="216248682" ref="contacto"/>
+    <file name="u4141-4.png" crc="4272619163" ref="contacto"/>
+    <file name="svg pegado 655314x71.svg" crc="381852393" ref="misión:nuestros-valores:visión"/>
+    <file name="svg pegado 655314x71_poster_.png" crc="4270810957" ref="misión"/>
+    <file name="u1699-6.png" crc="529733799" ref="misión"/>
+    <file name="whatsapp image 2026-01-23 at 23331 pm (1).jpg" crc="4161082860" ref="misión"/>
+    <file name="u2021-4.png" crc="231982907" ref="misión"/>
+    <file name="u2022-4.png" crc="81460176" ref="misión"/>
+    <file name="u1745-41.png" crc="121824774" ref="nuestros-valores"/>
+    <file name="whatsapp image 2026-01-23 at 60147 pm.jpg" crc="4157610737" ref="nuestros-valores"/>
+    <file name="u2035-4.png" crc="3967152033" ref="nuestros-valores"/>
+    <file name="u2036-4.png" crc="461025641" ref="nuestros-valores"/>
+    <file name="u1729-5.png" crc="4256435085" ref="visión"/>
+    <file name="whatsapp image 2026-02-15 at 41854 pm-u1730-fr.jpg" crc="299269380" ref="visión"/>
+    <file name="u2026-4.png" crc="3967152033" ref="visión"/>
+    <file name="u2027-4.png" crc="81460176" ref="visión"/>
+    <file name="whatsapp image 2026-01-25 at 43410 pm (1).jpg" crc="150074936" seo="true" ref="aprendizaje"/>
+    <file name="whatsapp image 2026-01-25 at 43410 pm.jpg" crc="338047641" seo="true" ref="aprendizaje"/>
+    <file name="whatsapp image 2026-02-04 at 82811 pm-crop-u4240.jpg" crc="4055464006" ref="aprendizaje"/>
+    <file name="whatsapp image 2026-01-25 at 43502 pm-crop-u2771.jpg" crc="305052964" ref="aprendizaje"/>
+    <file name="u2619-4.png" crc="426550685" ref="aprendizaje"/>
+    <file name="u2615-7.png" crc="3997202060" ref="aprendizaje"/>
+    <file name="u2616-23.png" crc="112351166" ref="aprendizaje"/>
+    <file name="u2618-4.png" crc="3985880807" ref="aprendizaje"/>
+    <file name="u3412-4.png" crc="3970042864" ref="café-para-padres"/>
+    <file name="whatsapp image 2026-02-04 at 12101 pm (1)-crop-u3901.jpg" crc="4133208361" ref="café-para-padres"/>
+    <file name="whatsapp image 2026-02-04 at 12101 pm-crop-u3955.jpg" crc="3858079672" ref="café-para-padres"/>
+    <file name="whatsapp image 2026-02-04 at 12049 pm.jpg" crc="3846666823" seo="true" ref="café-para-padres"/>
+    <file name="u3406-6.png" crc="4012327677" ref="café-para-padres"/>
+    <file name="u3409-4.png" crc="3985880807" ref="café-para-padres"/>
+  </folder>
+  <folder name="phone">
+    <folder name="css">
+      <file name="misi_n.css" crc="4107295331" ref="phone>misión"/>
+      <file name="nuestros-programas.css" crc="4107295331" ref="phone>nuestros-programas"/>
+      <file name="visi_n.css" crc="4107295331" ref="phone>visión"/>
+      <file name="nuestros-valores.css" crc="4107295331" ref="phone>nuestros-valores"/>
+      <file name="anuncios-importantes.css" crc="4107295331" ref="phone>anuncios-importantes"/>
+      <file name="lenguaje.css" crc="4107295331" ref="phone>lenguaje"/>
+      <file name="lengua-de-se_as-mexicana.css" crc="4107295331" ref="phone>lengua-de-señas-mexicana"/>
+      <file name="aprendizaje.css" crc="4107295331" ref="phone>aprendizaje"/>
+      <file name="formulario.css" crc="4107295331" ref="phone>formulario"/>
+      <file name="capacitaci_n.css" crc="4107295331" ref="phone>capacitación"/>
+      <file name="noticias.css" crc="4107295331" ref="phone>noticias"/>
+      <file name="audici_n.css" crc="4107295331" ref="phone>audición"/>
+      <file name="caf_-para-padres.css" crc="4107295331" ref="phone>café-para-padres"/>
+      <file name="index.css" crc="4107295331" ref="phone>index"/>
+      <file name="altas.css" crc="4107295331" ref="phone>altas"/>
+      <file name="contacto.css" crc="4107295331" ref="phone>contacto"/>
+    </folder>
+    <file name="index.html" crc="4151964442" seo="true" mt="1770759018950" redirect="false"/>
+    <file name="misión.html" crc="144266990" seo="true" mt="1770759019259" redirect="false"/>
+    <file name="visión.html" crc="4099345612" seo="true" mt="1770759019267" redirect="false"/>
+    <file name="nuestros-valores.html" crc="56123890" seo="true" mt="1770759019279" redirect="false"/>
+    <file name="nuestros-programas.html" crc="4083164273" seo="true" mt="1770759019289" redirect="false"/>
+    <file name="lenguaje.html" crc="144016135" seo="true" mt="1770759019297" redirect="false"/>
+    <file name="formulario.html" crc="4193831600" seo="true" mt="1770759019305" redirect="false"/>
+    <file name="audición.html" crc="504722035" seo="true" mt="1770759019317" redirect="false"/>
+    <file name="aprendizaje.html" crc="92475275" seo="true" mt="1770759019326" redirect="false"/>
+    <file name="lengua-de-señas-mexicana.html" crc="75548677" seo="true" mt="1770759019334" redirect="false"/>
+    <file name="capacitación.html" crc="229539333" seo="true" mt="1770759019344" redirect="false"/>
+    <file name="café-para-padres.html" crc="376601615" seo="true" mt="1770759019348" redirect="false"/>
+    <file name="noticias.html" crc="4251767236" seo="true" mt="1770759019360" redirect="false"/>
+    <file name="anuncios-importantes.html" crc="304111644" seo="true" mt="1770759019364" redirect="false"/>
+    <file name="altas.html" crc="19830919" seo="true" mt="1770759019380" redirect="false"/>
+    <file name="contacto.html" crc="293317319" seo="true" mt="1770759019384" redirect="false"/>
+  </folder>
+  <file name="index.html" crc="4179804908" seo="true" mt="1771612867223" redirect="true"/>
+  <file name="noticias.html" crc="4116421044" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="nuestros-programas.html" crc="3929592875" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="lenguaje.html" crc="3758961169" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="lengua-de-señas-mexicana.html" crc="469628638" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="audición.html" crc="331640532" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="formulario.html" crc="510801410" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="anuncios-importantes.html" crc="252739334" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="altas.html" crc="4162482139" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="capacitación.html" crc="4213481531" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="contacto.html" crc="128737685" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="misión.html" crc="4189106584" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="nuestros-valores.html" crc="3948829457" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="visión.html" crc="195469802" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="aprendizaje.html" crc="3761468054" seo="true" mt="1771612816117" redirect="true"/>
+  <file name="café-para-padres.html" crc="56946887" seo="true" mt="1771612816117" redirect="true"/>
+</manifest>
